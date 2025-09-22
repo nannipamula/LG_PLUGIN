@@ -1,0 +1,353 @@
+﻿:root {
+    --elixir-blue: #0078D4;
+    --elixir-dark: #005A9E;
+    --neutral-1: #ffffff;
+    --neutral-2: #f3f2f1;
+    --neutral-3: #edebe9;
+    --text-1: #323130;
+    --muted: #605E5C;
+    --success: #107C10;
+    --danger: #D13438;
+    --panel-radius: 6px;
+}
+
+/* Base */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--text-1);
+    background: var(--neutral-2);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Main container */
+#content-main {
+    padding: 16px;
+    max-width: 520px;
+    margin: 8px;
+}
+
+/* Inner panel */
+.padding {
+    background: var(--neutral-1);
+    border-radius: var(--panel-radius);
+    padding: 18px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+/* Headings and captions */
+.ms-font-xxl {
+    font-size: 18px;
+    margin: 0 0 8px 0;
+    color: var(--elixir-dark);
+}
+
+.ms-font-l {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-1);
+}
+
+.ms-font-m-plus {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* Form elements */
+label.ms-font-s {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 4px;
+    color: var(--muted);
+}
+
+select, input[type="text"], input, textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 10px;
+    border: 1px solid var(--neutral-3);
+    border-radius: 4px;
+    background: #fff;
+    font-size: 13px;
+    color: var(--text-1);
+    transition: box-shadow .12s, border-color .12s;
+}
+
+    select:focus, input:focus, textarea:focus {
+        outline: none;
+        border-color: var(--elixir-blue);
+        box-shadow: 0 0 0 3px rgba(0,120,212,0.08);
+    }
+
+/* Buttons */
+.Button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 12px;
+    font-size: 13px;
+    border-radius: 4px;
+    border: 1px solid transparent;
+    background: #f3f2f1;
+    color: var(--text-1);
+    cursor: pointer;
+    transition: background .12s, transform .06s, box-shadow .08s;
+    text-decoration: none;
+    min-height: 36px;
+    box-sizing: border-box;
+}
+
+    .Button:hover {
+        transform: translateY(-1px);
+    }
+
+    .Button:active {
+        transform: translateY(0);
+    }
+
+/* Primary / Secondary */
+.Button--primary {
+    background: linear-gradient(0deg, var(--elixir-blue), var(--elixir-blue));
+    color: #fff;
+    border-color: var(--elixir-dark);
+    box-shadow: 0 1px 0 rgba(0,0,0,0.04);
+    min-width: 160px;
+}
+
+    .Button--primary:hover {
+        background: linear-gradient(0deg, var(--elixir-dark), var(--elixir-dark));
+    }
+
+.Button--secondary {
+    background: #fff;
+    color: var(--text-1);
+    border: 1px solid #d1d1d1;
+    min-width: 160px;
+}
+
+/* Compact variant for small width where needed */
+.Button--compact {
+    min-width: 120px;
+    padding: 6px 10px;
+}
+
+/* Button inner parts */
+.Button-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 4px;
+    color: inherit;
+}
+
+.Button-label {
+    font-weight: 600;
+}
+
+/* Action row: aligns buttons consistently and handles wrapping */
+.action-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+}
+
+    /* Ensure the action-row has proper top/bottom spacing */
+    .action-row + hr, .action-row {
+        margin-top: 10px;
+        margin-bottom: 6px;
+    }
+
+/* Notification (MessageBanner) alignment small tweaks */
+.MessageBanner {
+    position: fixed;
+    right: 18px;
+    bottom: 86px;
+    z-index: 9999;
+    max-width: 360px;
+}
+
+/* Footer */
+.footer {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,0.02), rgba(0,0,0,0.04));
+    padding: 8px 12px;
+    box-shadow: 0 -1px 2px rgba(0,0,0,0.03);
+}
+
+    .footer .ms-font-xl {
+        font-size: 14px;
+        color: #1f6feb;
+    }
+
+/* Small utility classes */
+.hidden {
+    display: none !important;
+}
+
+.grid-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.grid-col {
+    flex: 1 1 auto;
+    min-width: 140px;
+}
+
+/* Template / authoring specific tweaks (header/footer, template picker) */
+/* Make header/footer inputs match other inputs and provide spacing */
+#authoring-area input#header-text,
+#authoring-area input#footer-text,
+#authoring-area #token-label {
+    padding: 8px 10px;
+    border: 1px solid var(--neutral-3);
+    border-radius: 4px;
+    background: #fff;
+    font-size: 13px;
+    color: var(--text-1);
+    box-sizing: border-box;
+    width: 100%;
+    margin-bottom: 6px;
+}
+
+/* Ensure header/footer buttons are visible and not hidden by other rules */
+#authoring-area #insert-header-button,
+#authoring-area #insert-footer-button {
+    margin-top: 6px;
+    min-width: 140px;
+    display: inline-flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background: #fff;
+    color: var(--text-1);
+    border: 1px solid #d1d1d1;
+    box-shadow: none;
+    z-index: 5;
+}
+
+/* More specific rule to override any external CSS that may hide secondary buttons */
+#authoring-area .Button.Button--secondary {
+    background: #fff !important;
+    color: var(--text-1) !important;
+    border: 1px solid #d1d1d1 !important;
+    box-shadow: none !important;
+}
+
+/* Template picker container layout */
+#template-picker-container {
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+    #template-picker-container label {
+        display: block;
+        font-size: 13px;
+        margin-bottom: 4px;
+        width: 100%;
+    }
+
+/* Template select styling */
+#template-select {
+    min-width: 260px;
+    max-width: 60%;
+    padding: 6px;
+    font-size: 13px;
+    box-sizing: border-box;
+    border: 1px solid var(--neutral-3);
+    border-radius: 4px;
+    background: #fff;
+}
+
+/* Open / Insert template button */
+#insert-template-button {
+    min-width: 120px;
+}
+
+/* Update button (placed next to upload) */
+#update-button {
+    min-width: 130px;
+}
+
+/* Ensure upload/preview/update buttons wrap well */
+#upload-button, #preview-button {
+    min-width: 120px;
+}
+
+/* Small adjustments for the credentials area and auth status */
+#credentials input {
+    margin-bottom: 8px;
+}
+
+/* Utility: subtle divider used in markup */
+hr {
+    border: none;
+    border-top: 1px solid #e6e6e6;
+    margin: 12px 0;
+}
+
+/* Responsive adjustments for narrow task pane widths */
+@media (max-width: 520px) {
+    #template-picker-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #template-select {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .action-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .Button {
+        width: 100%;
+    }
+}
+
+/* Additional responsiveness for very narrow panes */
+@media (max-width: 420px) {
+    #content-main {
+        margin: 6px;
+    }
+
+    .padding {
+        padding: 14px;
+    }
+
+    .Button {
+        padding: 8px 10px;
+        font-size: 13px;
+        min-width: auto;
+        width: 100%;
+    }
+
+    .Button--primary, .Button--secondary {
+        min-width: auto;
+    }
+
+    .MessageBanner {
+        right: 8px;
+        bottom: 84px;
+        max-width: 320px;
+    }
+}

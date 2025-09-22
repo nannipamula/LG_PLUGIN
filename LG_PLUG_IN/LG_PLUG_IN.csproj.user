@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <GeneratedFeatureId>941143a0-19a1-45b3-828a-51e1e06722fe</GeneratedFeatureId>
+    <GeneratedPackageId>03ceca6b-6135-4d00-a35b-61a389b76afd</GeneratedPackageId>
+    <GeneratedModuleId>{3417bed1-2ce1-4528-9776-2d82dda97832}</GeneratedModuleId>
+    <GeneratedListId>{d2fcd064-c640-4e8e-afca-deed1e2a3435}</GeneratedListId>
+    <GeneratedProductId>{bf438dbc-49bf-4b20-bbda-e9d0e2a3fef7}</GeneratedProductId>
+    <GeneratedAppVersion>1.0.0.0</GeneratedAppVersion>
+    <GeneratedClientSecret>HPJQFVdQAgj4NAd1ZUHDpcgfacTmzl/FU0Hw97Hq7Nw=</GeneratedClientSecret>
+  </PropertyGroup>
+</Project>

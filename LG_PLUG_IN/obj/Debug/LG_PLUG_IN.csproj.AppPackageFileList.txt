@@ -1,0 +1,2 @@
+bin\Debug\app.publish\OfficeAppManifests\LG_PLUG_INManifest.xml
+D:\LG_APP_POC_091825\LG_PLUG_IN\LG_PLUG_IN\bin\Debug\app.publish\LG_PLUG_IN.app

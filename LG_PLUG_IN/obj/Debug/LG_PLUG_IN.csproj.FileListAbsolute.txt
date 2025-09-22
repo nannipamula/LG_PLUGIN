@@ -1,0 +1,3 @@
+D:\LG_APP_POC_091825\LG_PLUG_IN\LG_PLUG_IN\obj\Debug\LG_PLUG_IN.csproj.AssemblyReference.cache
+D:\LG_APP_POC_091825\LG_PLUG_IN\LG_PLUG_IN\obj\Debug\LG_PLUG_IN.csproj.CoreCompileInputs.cache
+D:\LG_APP_POC_091825\LG_PLUG_IN\LG_PLUG_IN\bin\Debug\LG_PLUG_IN.dll.config
